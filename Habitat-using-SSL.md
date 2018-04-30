@@ -1,0 +1,1 @@
+When configuring the Z-Way access through the Habitat app you have the option to enable SSL. If you have configured SSL access to your Z-way controller you can enable this option for encrypted communications. However, do note that the hostname text field still needs you to specify the port number. For example: `zway.mydomain.com:443`
