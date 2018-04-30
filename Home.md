@@ -1,4 +1,4 @@
 # Habitat Documentation 
 
 ## FAQ
-* SSL
+* [SSL](https://github.com/ardevd/habitat/wiki/Using-SSL)
